@@ -9,3 +9,8 @@ resources:
   requests:
     cpu: 40m
     memory: 40M
+
+image:
+  repository: shrikanth06/${{values.app_name}}
+  pullPolicy: IfNotPresent
+  tag: latest
